@@ -1,5 +1,3 @@
-# Copyright 2026 Thomas Adamcik
-
 from dataclasses import dataclass
 
 from .secrets import SecretStore

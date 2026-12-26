@@ -1,5 +1,3 @@
-# Copyright 2026 Thomas Adamcik
-
 import re
 
 from redactyl import Action, RegexPathRule, RegexValueRule, build_redactor

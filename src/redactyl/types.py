@@ -1,5 +1,3 @@
-# Copyright 2026 Thomas Adamcik
-
 from dataclasses import dataclass
 from typing import TYPE_CHECKING, Literal, Protocol
 
