@@ -1,3 +1,5 @@
+# Copyright 2026 Thomas Adamcik
+
 from redactyl import Action, PathRule, build_redactor
 
 

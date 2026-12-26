@@ -1,3 +1,5 @@
+# Copyright 2026 Thomas Adamcik
+
 import pytest
 
 from redactyl import (

@@ -1,8 +1,6 @@
-<p align="center">
-  <img src="https://github.com/adamcik/redactyl/raw/main/static/redactyl.svg" alt="Redactyl logo" width="420" />
-</p>
-
 # Redactyl
+
+![Redactyl logo](https://github.com/adamcik/redactyl/raw/main/static/redactyl.svg)
 
 Defense-in-depth redaction and scrubbing for Python structured payloads.
 
