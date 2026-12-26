@@ -1,3 +1,5 @@
+# Copyright 2026 Thomas Adamcik
+
 from importlib.metadata import PackageNotFoundError, version
 
 from .core import (

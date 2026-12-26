@@ -1,3 +1,5 @@
+# Copyright 2026 Thomas Adamcik
+
 from dataclasses import dataclass
 from typing import TYPE_CHECKING, Literal, Protocol
 
@@ -7,7 +9,7 @@ if TYPE_CHECKING:
     from .secrets import SecretStore
 
 type JsonValue = (
-    int | float | str | bool | None | list["JsonValue"] | dict[str, "JsonValue"]
+    int | float | str | bool | list["JsonValue"] | dict[str, "JsonValue"] | None
 )
 
 
