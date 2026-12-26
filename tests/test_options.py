@@ -1,5 +1,3 @@
-# Copyright 2026 Thomas Adamcik
-
 from redactyl import Action, Options, PathRule, build_redactor
 
 

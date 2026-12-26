@@ -1,5 +1,3 @@
-# Copyright 2026 Thomas Adamcik
-
 import urllib.parse
 from typing import TypedDict
 
