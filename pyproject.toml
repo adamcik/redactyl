@@ -82,3 +82,6 @@ ignore = [
   "INP001", # implicit-namespace-package
   "S101", # assert
 ]
+
+[tool.uv]
+exclude-newer = "1 week"
