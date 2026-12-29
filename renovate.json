@@ -3,5 +3,15 @@
   "extends": [
     "github>adamcik/renovate-config:library",
     "github>adamcik/renovate-config:automerge"
+  ],
+  "packageRules": [
+    {
+      "description": "uv maintenance has no release timestamp; CI checks each artifact before manual merge",
+      "matchManagers": ["pep621"],
+      "matchUpdateTypes": ["lockFileMaintenance"],
+      "matchFileNames": ["/^uv\\.lock$/"],
+      "minimumReleaseAgeBehaviour": "timestamp-optional",
+      "automerge": false
+    }
   ]
 }
