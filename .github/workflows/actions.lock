@@ -7,6 +7,7 @@ workflows:
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'adamcik/nix-tooling@03474cbd37cedc82f533d69a65cdd23237b5798e'
         - 'adamcik/nix-tooling@3ed4a85c6a790d573374347dc5619b63c97ef846'
+        - 'adamcik/nix-tooling@7a3439fd69443c6658da99562a5e66e25833b719'
         - 'adamcik/nix-tooling@a73c6c63e01f95b7f7e88e95fc5a20a8339c66d4'
         - 'determinatesystems/magic-nix-cache-action@84c0677f58dcedf3b91f8223ce36a9ea5b3c84b7'
     '.github/workflows/lock.yml':
@@ -71,6 +72,11 @@ dependencies:
     'adamcik/nix-tooling@3ed4a85c6a790d573374347dc5619b63c97ef846':
         ref: 'main'
         commit: 'sha1-3ed4a85c6a790d573374347dc5619b63c97ef846'
+        owner_id: 82534
+        repo_id: 1361504018
+    'adamcik/nix-tooling@7a3439fd69443c6658da99562a5e66e25833b719':
+        ref: 'main'
+        commit: 'sha1-7a3439fd69443c6658da99562a5e66e25833b719'
         owner_id: 82534
         repo_id: 1361504018
     'adamcik/nix-tooling@a73c6c63e01f95b7f7e88e95fc5a20a8339c66d4':
